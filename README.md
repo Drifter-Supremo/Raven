@@ -6,6 +6,8 @@ A clipboard manager for macOS. Press ⌃⌥V to open your recent copies at the c
 
 Raven is native Swift and makes no network requests. Your history stays on your Mac.
 
+<img src="docs/raven-demo.gif" width="800" alt="Raven opens over a note, a search for trail finds a saved link, and Return pastes it into the note">
+
 ## Quick start
 
 You need an Apple Silicon Mac running macOS 26 or later, and Xcode with Swift 6.2 or newer.
