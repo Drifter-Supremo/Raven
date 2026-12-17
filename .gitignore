@@ -1,0 +1,58 @@
+# SwiftPM and Xcode build output / local workspace state
+.build/
+.swiftpm/
+build/
+build.noindex/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Packaged apps, distribution output, and debugging artifacts
+*.app/
+*.dSYM/
+*.dSYM.zip
+*.xcarchive/
+*.xcresult/
+*.dmg
+*.pkg
+*.profraw
+*.profdata
+
+# Local environment, credentials, and signing material
+.env
+.env.*
+!.env.example
+*.local.xcconfig
+Secrets.xcconfig
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+
+# Clipboard databases, including journals and SQLite sidecars
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Local captures, scratch work, and diagnostics
+# Put real clipboard samples here, never under Sources or test fixtures.
+/clipboard-data/
+/local-data/
+/scratch/
+/logs/
+*.log
+
+# macOS and temporary editor files
+.DS_Store
+._*
+*.swp
+*.swo
+*~
+
+# Private, persistent local signing identity. Never commit or share.
+/.local-signing/
